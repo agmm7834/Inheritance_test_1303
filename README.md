@@ -1,0 +1,1 @@
+# Inheritance_test_1303
